@@ -1,52 +1,52 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:39FF14&height=200&section=header&text=Thet%20Min%20Ko&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Lead&descAlignY=60&descAlign=50" width="100%" />
+<img src="assets/banner.svg" width="100%" alt="Thet Min Ko, engineering lead, Ontario, Canada" />
 
-<div align="center">
+Engineering lead with 10+ years building web systems. Most recently Engineering Lead and founding engineer at **Nomad Inc.** in Toronto, leading a team of six on the Nomad Fuel platform. Previously Central Technical Lead at **Ufinity**, delivering GovTech Singapore's GatherSG platform.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=620&lines=10%2B+Years+of+Building+at+Scale;Engineering+Lead;Previously+Central+Technical+Lead+%40+Ufinity;GatherSG+%28GovTech+Singapore%29;Ontario%2C+Canada" alt="Typing SVG" />
-
-</div>
-
----
-
-## About
-
-Engineering leader with 10+ years of experience building resilient, scalable web systems. Most recently Engineering Lead | Founding Engineer at **Nomad Inc.**, leading a team of six engineers on the Nomad Fuel platform. Previously Central Technical Lead at **Ufinity**, delivering GovTech Singapore's GatherSG platform.
+Now building **Kestrel Lab**.
 
 > *"Quality is always better than quantity."*
 
----
+<br/>
 
-## Tech Stack
+<a href="https://kestrellab.dev"><img src="assets/kestrel-lab.svg" width="100%" alt="Kestrel Lab bench: product 01, Tern, an immersive globe, in development" /></a>
 
-<div align="center">
+[**kestrellab.dev**](https://kestrellab.dev) is a new software lab that builds its own products with a software factory of AI agents. I decide what gets built. 23 agents handle the how, and nothing merges until four layers of review and every check agree.
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts,react,nextjs,postgres,mysql,redis,docker,aws,gcp,terraform,prisma&theme=dark" />
+**01 · [Tern](https://tern.kestrellab.dev)**, in development. An immersive globe of what is happening on Earth right now: storms, floods, heat, flights, satellites, the aurora and the night sky. Free to open in a browser. Three.js on WebGL, React and TanStack Router on the web, NestJS on Fastify with Prisma and PostgreSQL behind it, and open data from NOAA, NASA and CelesTrak.
 
-**Also:** React Native · Expo
+Every product starts on the same platform: shared libraries in one Nx monorepo, one pipeline for every change, a Terraform stack per product, one Kestrel sign-in on our own OpenID server, and a knowledge center where each decision is written down once.
 
-</div>
+### Also on the desk
 
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=thetminko&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-
-</div>
+| Project | What it does |
+| --- | --- |
+| Ante | Planning poker for agile teams, with or without Jira |
+| Gitabox | Paste a YouTube link, get the beats and chords scrolling in sync with the video |
+| Kaleido | In progress: guests upload event photos from a QR code, and it builds a highlight video from all of them |
+| CELPIP speaking coach | Practice for all 8 CELPIP speaking tasks, with 220+ prompts |
+| Trips | A photo journal of road trips, one page per trip with the route drawn from each stop |
 
 <br/>
 
+<img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, Node.js, NestJS, React, Next.js, React Native, Expo, PostgreSQL, MySQL, Redis, Prisma, AWS, GCP, Docker, Terraform, GitHub Actions, Three.js, WebGL, Vite, TanStack, Fastify, Nx, Claude Code" />
+
+<sub>TypeScript · Node.js · NestJS · React · Next.js · React Native · Expo · PostgreSQL · MySQL · Redis · Prisma · AWS · GCP · Docker · Terraform · GitHub Actions · Three.js · WebGL · Vite · TanStack · Fastify · Nx · Claude Code</sub>
+
+## Activity
+
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=thetminko&hide_border=true&border_radius=0&background=0b0b0b&stroke=333331&ring=b4f2cf&fire=b4f2cf&currStreakNum=f2f2ee&sideNums=f2f2ee&currStreakLabel=f2f2ee&sideLabels=888886&dates=888886&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak stats" />
+
+<br/><br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thetminko/thetminko/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thetminko/thetminko/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/thetminko/thetminko/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/thetminko/thetminko/output/github-contribution-grid-snake.svg" />
 </picture>
-</div>
 
----
+</div>
 
 ## Experience
 
@@ -67,20 +67,13 @@ Built the Nomad Fuel platform (Next.js, NestJS, React Native) and the driver app
 
 **Software Engineer**, Ufinity Pte Ltd *(Apr 2016 – Aug 2018)*
 
----
-
 ## Certifications
 
-- Frontend Developer (React) — HackerRank *(Mar 2025)*
-- Security Engineering on AWS — Trainocate Singapore *(Jul 2024)*
-- AWS Certified Solutions Architect – Associate — Amazon Web Services *(Apr 2019)*
-- Java — TestDome *(Jun 2018)*
-
----
+- Frontend Developer (React), HackerRank *(Mar 2025)*
+- Security Engineering on AWS, Trainocate Singapore *(Jul 2024)*
+- AWS Certified Solutions Architect – Associate, Amazon Web Services *(Apr 2019)*
+- Java, TestDome *(Jun 2018)*
 
 ## Links
 
-- [thetminko.com](https://www.thetminko.com)
-- [LinkedIn](https://www.linkedin.com/in/thetminko/)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,100:000000&height=120&section=footer" width="100%" />
+[kestrellab.dev](https://kestrellab.dev) · [tern.kestrellab.dev](https://tern.kestrellab.dev) · [thetminko.com](https://www.thetminko.com) · [LinkedIn](https://www.linkedin.com/in/thetminko/)
