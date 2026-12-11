@@ -22,9 +22,6 @@ Every product starts on the same platform: shared libraries in one Nx monorepo, 
 | --- | --- |
 | Ante | Planning poker for agile teams, with or without Jira |
 | Gitabox | Paste a YouTube link, get the beats and chords scrolling in sync with the video |
-| Kaleido | In progress: guests upload event photos from a QR code, and it builds a highlight video from all of them |
-| CELPIP speaking coach | Practice for all 8 CELPIP speaking tasks, with 220+ prompts |
-| Trips | A photo journal of road trips, one page per trip with the route drawn from each stop |
 
 <br/>
 
