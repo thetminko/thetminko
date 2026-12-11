@@ -10,7 +10,7 @@ Now building **Kestrel Lab**.
 
 <a href="https://kestrellab.dev"><img src="assets/kestrel-lab.svg" width="100%" alt="Kestrel Lab bench: product 01, Tern, an immersive globe, in development" /></a>
 
-[**kestrellab.dev**](https://kestrellab.dev) is a new software lab that builds its own products with a software factory of AI agents. I decide what gets built. 23 agents handle the how, and nothing merges until four layers of review and every check agree.
+[**kestrellab.dev**](https://kestrellab.dev) is a new software lab that builds its own products with a software factory of AI agents. I decide what gets built. 16 agents handle the how, and nothing merges until four layers of review and every check agree.
 
 **01 · [Tern](https://tern.kestrellab.dev)**, in development. An immersive globe of what is happening on Earth right now: storms, floods, heat, flights, satellites, the aurora and the night sky. Free to open in a browser. Three.js on WebGL, React and TanStack Router on the web, NestJS on Fastify with Prisma and PostgreSQL behind it, and open data from NOAA, NASA and CelesTrak.
 
