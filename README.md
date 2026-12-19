@@ -1,22 +1,8 @@
 <img src="assets/banner.svg" width="100%" alt="Thet Min Ko, engineering lead, Ontario, Canada" />
 
-Engineering lead with 10+ years building web systems. Most recently Engineering Lead and founding engineer at **Nomad Inc.** in Toronto, leading a team of six on the Nomad Fuel platform. Previously Central Technical Lead at **Ufinity**, delivering GovTech Singapore's GatherSG platform.
-
-Now building **Kestrel Lab**.
-
-> *"Quality is always better than quantity."*
+Engineering lead with 10+ years building web systems. Most recently Engineering Lead and founding engineer at **Nomad Inc.** in Toronto, leading a team of engineers on the Nomad Fuel platform. Previously Central Technical Lead at **Ufinity**, delivering GovTech Singapore's GatherSG platform.
 
 <br/>
-
-<a href="https://kestrellab.dev"><img src="assets/kestrel-lab.svg" width="100%" alt="Kestrel Lab bench: product 01, Tern, an immersive globe, in development" /></a>
-
-[**kestrellab.dev**](https://kestrellab.dev) is a new software lab that builds its own products with a software factory of AI agents. I decide what gets built. 16 agents handle the how, and nothing merges until four layers of review and every check agree.
-
-**01 · [Tern](https://tern.kestrellab.dev)**, in development. An immersive globe of what is happening on Earth right now: storms, floods, heat, flights, satellites, the aurora and the night sky. Free to open in a browser. Three.js on WebGL, React and TanStack Router on the web, NestJS on Fastify with Prisma and PostgreSQL behind it, and open data from NOAA, NASA and CelesTrak.
-
-Every product starts on the same platform: shared libraries in one Nx monorepo, one pipeline for every change, a Terraform stack per product, one Kestrel sign-in on our own OpenID server, and a knowledge center where each decision is written down once.
-
-### Also on the desk
 
 | Project | What it does |
 | --- | --- |
@@ -44,25 +30,6 @@ Every product starts on the same platform: shared libraries in one Nx monorepo, 
 </picture>
 
 </div>
-
-## Experience
-
-**Engineering Lead | Founding Engineer**, Nomad Inc., Toronto *(Oct 2026)*
-
-**Senior Full Stack Engineer | Founding Engineer**, Nomad Inc. (Nomad Fuel Inc. until Jun 2026) *(Nov 2025 – Oct 2026)*  
-Built the Nomad Fuel platform (Next.js, NestJS, React Native) and the driver app, live on iOS and Android.
-
-**Full Stack Engineer 2**, Nomad Fuel Inc. *(Jul 2025 – Oct 2025)*
-
-**Software Engineer Specialist** (Central Technical Lead, GatherSG, client: GovTech Singapore), Ufinity Pte Ltd *(Sep 2022 – Feb 2025)*
-
-**Lead Software Engineer**, Ufinity Pte Ltd *(Nov 2021 – Aug 2022)*
-
-**Senior Software Engineer 2**, Ufinity Pte Ltd *(Mar 2020 – Oct 2021)*
-
-**Senior Software Engineer**, Ufinity Pte Ltd *(Sep 2018 – Feb 2020)*
-
-**Software Engineer**, Ufinity Pte Ltd *(Apr 2016 – Aug 2018)*
 
 ## Certifications
 
