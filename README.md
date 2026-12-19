@@ -4,13 +4,6 @@ Engineering lead with 10+ years building web systems. Most recently Engineering 
 
 <br/>
 
-| Project | What it does |
-| --- | --- |
-| Ante | Planning poker for agile teams, with or without Jira |
-| Gitabox | Paste a YouTube link, get the beats and chords scrolling in sync with the video |
-
-<br/>
-
 <img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, Node.js, NestJS, React, Next.js, React Native, Expo, PostgreSQL, MySQL, Redis, Prisma, AWS, GCP, Docker, Terraform, GitHub Actions, Three.js, WebGL, Vite, TanStack, Fastify, Nx, Claude Code" />
 
 <sub>TypeScript · Node.js · NestJS · React · Next.js · React Native · Expo · PostgreSQL · MySQL · Redis · Prisma · AWS · GCP · Docker · Terraform · GitHub Actions · Three.js · WebGL · Vite · TanStack · Fastify · Nx · Claude Code</sub>
